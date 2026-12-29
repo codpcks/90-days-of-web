@@ -1,0 +1,12 @@
+import { _electron } from 'playwright-core'; import fs from 'node:fs';
+const D = '/tmp/web90-data'; fs.rmSync(D, { recursive: true, force: true });
+const go = () => _electron.launch({ executablePath: process.cwd() + '/out/linux/electron', args: ['--no-sandbox', `--user-data-dir=${D}`, process.cwd() + '/out/linux/resources/app'], timeout: 20000 });
+let a = await go(); let p = await a.firstWindow(); p.setDefaultTimeout(6000); await p.waitForSelector('.today'); console.log('title:', await p.title());
+await p.click('.today .btn'); await p.click('.page .btn.big'); await p.waitForTimeout(800);
+await p.click('.cm-content'); await p.keyboard.press('Control+A'); await p.keyboard.insertText('<h1>Ye</h1><p>One</p><p>Two <a href="https://example.com">x</a></p>'); await p.click('.review button'); await p.waitForFunction(() => /of|works/.test(document.querySelector('.verdict').textContent)); console.log(await p.textContent('.verdict'));
+await p.evaluate(() => { const s = JSON.parse(localStorage.web90); for (let i = 1; i < 61; i++) s.days[i] = { ...s.days[i], passed: 'x', best: 80 }; localStorage.web90 = JSON.stringify(s); }); await p.waitForTimeout(500);
+await a.close(); a = await go(); p = await a.firstWindow(); p.setDefaultTimeout(6000); await p.waitForSelector('.today'); console.log('after restart:', await p.textContent('.today .kicker'));
+await p.evaluate(() => { location.hash = '#/day/61/lesson'; }); await p.waitForTimeout(800); await p.click('.pane:not([hidden]) .cm-content'); await p.keyboard.press('Control+A'); await p.keyboard.insertText('while (true) {}'); await p.keyboard.press('Control+Enter');
+await p.waitForTimeout(3500); console.log('loop:', await p.locator('.bench .console').textContent()); const t = await Promise.race([p.evaluate(() => 'alive').catch(e => 'err ' + e.message), new Promise(r => setTimeout(() => r('frozen'), 3000))]); console.log('endless loop: app is', t);
+await p.click('.pane:not([hidden]) .cm-content'); await p.keyboard.press('Control+A'); await p.keyboard.insertText('console.log("back", 5)'); await p.keyboard.press('Control+Enter'); for (let i = 0; i < 5; i++) { await p.waitForTimeout(1000); const c = await p.locator('.bench .console').textContent(); if (c) { console.log('fixed code runs after', i + 1, 's:', c); break; } if (i === 4) console.log('STILL HUNG'); }
+await p.screenshot({ path: '/tmp/s-el.png' }).catch(() => {}); a.process().kill('SIGKILL'); process.exit(0);

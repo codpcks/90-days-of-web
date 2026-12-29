@@ -1,0 +1,450 @@
+1.1 | 1 | You open a news site. The server sends text, and your browser turns it into headlines and pictures.
+1.2 | 2 | A page with only HTML is plain but complete: headings, text and links are all there.
+1.3 | 3 | `<p>See you soon.</p>` is another complete paragraph.
+1.4 | 3 | `<h1>News</h1>` works the same way: open, content, close.
+1.5 | 3 | In `<p>Tea</p>`, the paragraph ends at `</p>`.
+2.1 | 1 | A page about bread starts with `<h1>Bread</h1>`, and its parts use `<h2>`.
+2.2 | 1 | Below `<h2>Planting</h2>`, a smaller topic is `<h3>`, even if you like its size less. CSS changes the size.
+2.3 | 2 | `<h2>Prices</h2>` is one element: opening tag, content, closing tag.
+2.4 | 3 | `<p>Good      day</p>` shows "Good day" with one space.
+2.5 | 4 | `<p>A <strong>big</strong> day</p>` closes the inner element first.
+3.1 | 2 | A photo of your cat goes in `<body>`. The page's title goes in `<head>`.
+3.2 | 3 | `<title>Tea shop</title>` appears on the tab, not on the page.
+3.3 | 2 | Everything between `<body>` and `</body>` is drawn in the window.
+3.4 | 4 | In `<html lang="fr">`, the name is `lang` and the value is `fr`.
+3.5 | 5 | An `<li>` that stands further to the right than `<ul>` shows at once that it is inside.
+4.1 | 1 | `<p><strong>Warning:</strong> wet floor</p>` marks only one word.
+4.2 | 3 | `<hr>` draws a line and has nothing to wrap either.
+4.3 | 3 | Use `<br>` inside an address or a poem. Space between paragraphs is a job for CSS.
+4.4 | 5 | `<!-- Prices are updated in May -->` does not appear on the page.
+4.5 | 5 | A comment with a password would be visible to everyone who opens the source.
+5.1 | 2 | Shopping can be bought in any order, so it is a `<ul>`. Directions to a house need an `<ol>`.
+5.2 | 3 | `<ul><li>Tea</li><li>Rice</li></ul>` has one `<li>` for each entry.
+5.3 | 2 | Delete step 1 of 4 and the list shows 1, 2, 3 again.
+5.4 | 4 | `<li>Fruit<ul><li>Apple</li></ul></li>` keeps the inner list inside its entry.
+5.5 | 5 | `<dt>HTML</dt><dd>The structure of a page</dd>` is a term and its explanation.
+6.1 | 2 | `<a href="team.html">Our team</a>` leads to another page in the same folder.
+6.2 | 2 | `<a href="www.mdn.dev">` on `https://a.example/blog/` leads to `https://a.example/blog/www.mdn.dev`.
+6.3 | 3 | `<a href="#team">Team</a>` jumps to `<h2 id="team">`.
+6.4 | 6 | "Download the menu" is clear even when it is read alone. "Here" is not.
+6.5 | 3 | If two headings had `id="team"`, the link `#team` would reach only the first one.
+7.1 | 1 | `<img src="images/tree.png" alt="Old oak tree">` loads the file `tree.png`.
+7.2 | 2 | If the photo of a broken window fails to load, `alt="Shop window with a long crack"` still tells the story.
+7.3 | 2 | A small star beside a heading adds nothing, so `alt=""` is right.
+7.4 | 3 | With `width="600" height="400"`, the text below stays in place while the photo is loading.
+7.5 | 5 | A photo of a beach suits WebP or JPG. A company's logo suits SVG.
+8.1 | 1 | Opening `https://a.example/` makes the server send `index.html`.
+8.2 | 2 | From `blog/post.html`, the path `../style.css` finds the file in the main folder.
+8.3 | 2 | From `shop/list.html`, the path `../images/bag.jpg` leaves `shop` and enters `images`.
+8.4 | 4 | `our-team.jpg` is safe. `Our Team!.JPG` has a space, a sign and capitals.
+8.5 | 5 | `Logo.png` and `logo.png` are the same file on Windows, but two different ones on most servers.
+9.1 | 1 | On a page about one cake, the recipe is in `<main>`. The menu and the logo are not.
+9.2 | 1 | `<div class="nav">` has the same kind of better version: `<nav>`.
+9.3 | 2 | A customer review also makes sense alone, so it can be an `<article>`.
+9.4 | 3 | `<nav>` says "navigation". `<div>` says nothing about its content.
+9.5 | 1 | A page has many `<section>` elements but one visible `<main>`.
+10.1 | 1 | For a page about a dog, you might list: name, photo, habits, contact. Then you choose the elements.
+10.2 | 1 | Add the menu, look at the page, then add the photo and look again.
+10.3 | 2 | `<a href="#work">Work</a>` leads to `<section id="work">`.
+10.4 | 3 | h1, h2, h2, h3 is fine too. h1, h4 skips two levels.
+10.5 | 2 | `<title>About Kim</title>` goes in the head, and `<h1>About Kim</h1>` goes in the body.
+11.1 | 1 | Three `<tr>` elements make a table with three rows.
+11.2 | 2 | `<th>Price</th>` names a column, and `<td>12</td>` is a value in it.
+11.3 | 2 | `<th scope="row">Monday</th>` does the same for a row.
+11.4 | 3 | In a table with 4 columns, a cell with `colspan="2"` leaves room for 2 more.
+11.5 | 1 | Prices for sizes S, M and L in three shops fit a table. A page layout does not.
+12.1 | 2 | `<label for="town">` belongs to `<input id="town">`.
+12.2 | 3 | `<input id="age">` is shown and can be filled in, but `<input id="age" name="age">` is also sent.
+12.3 | 2 | With only a placeholder "Name", the hint is gone after the first letter. A label stays.
+12.4 | 3 | `<input id="p1" name="phone">` with 555 sends `phone=555`.
+12.5 | 5 | A "Show help" button inside a form needs `type="button"`, or it sends the form.
+13.1 | 2 | Small and Large with `name="size"` are one group. Red and Blue with `name="colour"` are another.
+13.2 | 3 | Pizza toppings: checkboxes. Pizza size: radio buttons.
+13.3 | 2 | `<input type="radio" name="size" value="L">` sends `size=L`.
+13.4 | 5 | `<textarea name="note"></textarea>` needs both tags, even when it is empty.
+13.5 | 2 | `<legend>Size</legend>` tells people what "S, M, L" is about.
+14.1 | 1 | `<input name="phone" required>` stops the form while the field is empty.
+14.2 | 2 | `<input type="number" max="10">` refuses 11. `maxlength="10"` would count letters.
+14.3 | 3 | `pattern="[A-Z]{2}"` without `required` accepts `DE` and an empty field, but not `D`.
+14.4 | 4 | Anyone can open developer tools and delete `required`. The server would receive an empty name.
+14.5 | 4 | `autocomplete="name"` lets the browser suggest the visitor's name.
+15.1 | 1 | `<div>` can hold a whole card. `<span>` can hold one price inside a sentence.
+15.2 | 2 | `class="btn btn-big"` gives two classes: `btn` and `btn-big`.
+15.3 | 3 | Six team members can share `class="member"`. The one search box can have an `id`.
+15.4 | 4 | `warning` still fits after a redesign. `red-text` is wrong as soon as the text turns orange.
+15.5 | 5 | For the main content, use `<main>`. For a box needed only for styling, use `<div>`.
+16.1 | 2 | `<audio src="song.mp3" controls></audio>` shows a player.
+16.2 | 1 | If the browser cannot play WebM, it goes on to the MP4 in the next `<source>`.
+16.3 | 1 | Someone on a quiet train can follow the film by reading the captions.
+16.4 | 3 | `<iframe title="Map to our shop" ...>` tells a screen reader what is inside.
+16.5 | 4 | A 20-minute film can be hundreds of megabytes. A video service sends only what is needed.
+17.1 | 1 | `Tom &amp; Kim` shows "Tom & Kim".
+17.2 | 3 | "Add to basket" does something, so it is a button. "Our prices" leads to a page, so it is a link.
+17.3 | 4 | Tab to a menu button, press Space to open it, press Esc to close it. Is the focus still visible?
+17.4 | 5 | `<button aria-label="Delete">🗑</button>` is announced as "Delete, button".
+17.5 | 3 | A real `<button>` reacts to Enter and Space without any extra code.
+18.1 | 1 | "Bike repair in Leeds | Spoke & Chain" says more than "Home".
+18.2 | 1 | Search for any shop: the grey text under the blue title often comes from the description.
+18.3 | 2 | With twenty open tabs, people find yours by its little icon.
+18.4 | 3 | `og:image` chooses the picture that appears when your link is sent in a chat.
+18.5 | 1 | `<title>Contact | Luna Café</title>` names the page first and then the site.
+19.1 | 1 | You can also right-click something on the page and choose Inspect.
+19.2 | 1 | If you forget `</p>`, the Elements tab shows the closing tag that the browser added.
+19.3 | 4 | A missing `</a>` turns all the following text into a link in the same way.
+19.4 | 3 | One missing `</div>` can cause ten messages. Fix it, and nine others may disappear.
+19.5 | 1 | Try a new price in the Elements tab, and then write it into your file to keep it.
+20.1 | 2 | Ingredients can be in any order, so they are a `<ul>`.
+20.2 | 3 | First the headings, then the text, then the pictures, with a look at the page each time.
+20.3 | 2 | A name fits in an `<input>`. A story about your holiday needs a `<textarea>`.
+20.4 | 4 | "Pizza, Ingredients, Steps, Comments" reads like a table of contents, so the order works.
+20.5 | 4 | Black text on white with blue links is normal for HTML alone.
+21.1 | 1 | `font-size: 20px;` follows the same pattern.
+21.2 | 1 | In `color: red; margin: 0`, one semicolon separates two declarations.
+21.3 | 3 | Change `color` once in `style.css`, and all ten pages have the new colour.
+21.4 | 3 | `<link rel="stylesheet" href="css/main.css">` works for a file in a folder.
+21.5 | 4 | `background-colour` fails for the same reason. It must be `background-color`.
+22.1 | 1 | `class="price"` in the HTML is `.price` in the CSS.
+22.2 | 3 | `nav a` styles links in the menu but not links in the text.
+22.3 | 2 | `p, li { color: navy; }` styles all paragraphs and all list items.
+22.4 | 4 | `.btn.red` needs both classes. `.btn .red` with a space means "red inside btn".
+22.5 | 1 | HTML: `class="note"`. CSS: `.note`. The dot appears only in the CSS.
+23.1 | 1 | `color: white; background-color: navy;` gives white letters on a dark box.
+23.2 | 2 | `#ff0000` is pure red, because only the first pair is at its highest value.
+23.3 | 4 | `hsl(120 60% 30%)` is a darker green than `hsl(120 60% 60%)`.
+23.4 | 5 | Light gray `#aaaaaa` on white has only about 2.3 to 1. `#595959` has about 7 to 1.
+23.5 | 5 | "Please enter your name" next to the red field helps everyone.
+24.1 | 1 | With `font-family: Lora, Georgia, serif`, a PC without Lora shows Georgia.
+24.2 | 3 | At 20px text, a line height of 1.5 makes lines 30px apart.
+24.3 | 2 | `font-weight: 700` is bold, and 400 switches it back to normal.
+24.4 | 4 | `a:hover { text-decoration: underline; }` brings the line back under the mouse.
+24.5 | 4 | `text-align: right` moves the text to the other side in the same way.
+25.1 | 2 | 3rem at a root size of 16px is 48px. At 20px it is 60px.
+25.2 | 2 | If a visitor sets the basic size to 24px, `1rem` becomes 24px and `16px` stays 16px.
+25.3 | 4 | In a parent with 400px of room inside, `width: 50%` is 200px, whatever the window does.
+25.4 | 5 | `max-width: 60ch` ends each line after roughly 60 characters.
+25.5 | 7 | 40px ÷ 16 = 2.5rem.
+26.1 | 1 | In a framed picture, the mat between picture and frame is the padding.
+26.2 | 1 | `padding: 20px` makes a yellow box larger. `margin: 20px` moves its neighbours away.
+26.3 | 3 | `padding: 0 16px` means nothing at the top and bottom, 16px at the sides.
+26.4 | 4 | 40px below and 10px above gives a gap of 40px between two normal blocks.
+26.5 | 3 | `margin: 0 auto` also has two values: vertical 0, horizontal automatic.
+27.1 | 1 | 100px wide with 5px of padding and a 1px border is 112px.
+27.2 | 2 | With `border-box`, `width: 300px; padding: 20px` stays 300px wide.
+27.3 | 3 | In a window of 500px, `max-width: 700px` gives 500px. `width: 700px` sticks out.
+27.4 | 4 | `max-width: 600px; margin: 0 auto;` leaves the same space on the left and right.
+27.5 | 5 | A German translation can be a third longer and no longer fit in 100px of height.
+28.1 | 1 | A wide photo in a tall box loses its left and right edges with `cover`.
+28.2 | 1 | The photo of a product is content. A paper pattern behind the text is background.
+28.3 | 4 | `border-radius: 8px` only softens the corners of a card.
+28.4 | 5 | In `2px 4px 12px black`, the shadow moves 2px right and 4px down with 12px of blur.
+28.5 | 3 | `linear-gradient(rgb(0 0 0 / 50%), rgb(0 0 0 / 50%))` over the photo darkens it evenly.
+29.1 | 2 | `#top` beats `.a.b.c`, although that has three classes.
+29.2 | 3 | `a { color: red; } a { color: green; }` gives green links.
+29.3 | 4 | Set `font-family` on `body`, and headings and paragraphs get it too. A `border` would not be passed on.
+29.4 | 4 | `button` also ignores the font of `body`, because the browser has its own rule for it.
+29.5 | 6 | Your `color: red` is crossed out, and above it stands `color: navy` from `.card p`.
+30.1 | 2 | For a business card: first the card's width, then the logo's place, then the text size.
+30.2 | 3 | A wide photo in a square stays natural, and only its sides are cut off.
+30.3 | 4 | Going from 8px to 24px of padding often helps more than a new colour.
+30.4 | 2 | `.menu a` styles only links in the menu.
+30.5 | 3 | The automatic margins on both sides share the free space equally.
+31.1 | 2 | If you open only `index.html`, VS Code does not show `style.css` beside it.
+31.2 | 4 | A dot on the tab in VS Code means "not saved yet". Press Ctrl + S.
+31.3 | 4 | Save the file, and the browser window next to it changes by itself.
+31.4 | 3 | `ul>li*3` and Tab writes a list with three items.
+31.5 | 2 | `<link rel="stylesheet" href="style.css">` stands above `</head>`.
+32.1 | 1 | `<strong>` stays in the line too. `<p>` starts a new one.
+32.2 | 1 | `height` on an `<a>` does nothing either until you change its display.
+32.3 | 2 | A tag such as "New" beside a title can use it to get padding on all sides.
+32.4 | 4 | Hide the second of three boxes: with `display: none` the third moves up, with `visibility: hidden` a hole stays.
+32.5 | 3 | A `<span>` with `display: block` fills the line but still has no meaning.
+33.1 | 1 | To put three buttons in a row, style the `<div>` around them.
+33.2 | 2 | `justify-content: center` brings all items together in the middle.
+33.3 | 3 | A small icon beside large text looks right with `align-items: center`.
+33.4 | 1 | Three items with `gap: 10px` have two gaps, and none at the outside.
+33.5 | 5 | In a column, `align-items` moves the items left and right instead.
+34.1 | 1 | Four items with `flex: 1` in 400px, without gaps, are 100px each.
+34.2 | 3 | Ten tags on a phone become three or four lines.
+34.3 | 2 | A round photo beside a long text stays round with it.
+34.4 | 4 | In `flex: 0 0 300px`, the item starts at 300px and never changes.
+34.5 | 5 | "Log in" stands on the right, while the other links stay on the left.
+35.1 | 2 | `2fr 1fr 1fr` in 400px without gaps gives 200, 100 and 100 pixels.
+35.2 | 2 | `repeat(2, 100px)` means `100px 100px`.
+35.3 | 3 | Two columns have three lines, like two boxes drawn next to each other.
+35.4 | 3 | `grid-column: 2 / -1` starts at line 2 and also goes to the end.
+35.5 | 4 | A row of tags is one line: flexbox. A chessboard is rows and columns: grid.
+36.1 | 1 | In a window of 900px, `minmax(300px, 1fr)` without gaps gives three columns.
+36.2 | 2 | `"menu text" "foot foot"` describes a page with two rows.
+36.3 | 2 | In `"x x x" "y z z"`, the area `z` covers two columns.
+36.4 | 3 | The footer stays at the bottom of the window, even with one sentence of text.
+36.5 | 4 | If the last box is drawn first, Tab still reaches it last, which confuses people.
+37.1 | 1 | A number on a bell icon needs `position: relative` on the icon's box.
+37.2 | 3 | Letters in a contact list that stay at the top while you scroll are sticky.
+37.3 | 1 | If the first of three lines becomes absolute, the second moves up under it.
+37.4 | 4 | A menu with `z-index: 20` covers a sibling with `z-index: 10`.
+37.5 | 5 | `inset: 10px` sets all four sides to 10px, like a frame inside the parent.
+38.1 | 1 | `button:hover` does the same for buttons.
+38.2 | 1 | Press Tab on a page without focus styles, and you no longer know where you are.
+38.3 | 2 | `li:nth-child(even)` selects the second, fourth and sixth.
+38.4 | 3 | `.new::before { content: "★ "; }` works. Without `content`, nothing appears.
+38.5 | 3 | A small arrow in front of a link is decoration. A price must be in the HTML.
+39.1 | 1 | On `.card`, it works both ways. Only on `.card:hover`, the way back is sudden.
+39.2 | 1 | `transition: opacity 1s` fades something in within one second.
+39.3 | 2 | `translateX(20px)` moves an element to the right.
+39.4 | 4 | Moving a card with `transform` is smooth. Changing its `margin` moves everything around it.
+39.5 | 4 | At 2 seconds, visitors have left the button before the effect ends.
+40.1 | 1 | A page for a course leads to "Reserve a place". A link to old news distracts from it.
+40.2 | 3 | `<section class="blue"><div class="container">` gives a full-width stripe with centred text.
+40.3 | 2 | With 8, 16 and 32 you choose quickly. Values such as 13 and 19 look accidental.
+40.4 | 4 | Headings have margins of their own too, which often explains a gap at the top.
+40.5 | 5 | `display: flex; justify-content: space-between;` puts the logo left and the menu right.
+41.1 | 1 | If your page looks like a tiny newspaper on the phone, look for the viewport tag first.
+41.2 | 2 | `@media (max-width: 500px)` is the opposite: 500px or less.
+41.3 | 3 | First `.cards { display: grid; }`, then three columns inside a `min-width` query.
+41.4 | 4 | If lines get too long at 650px, then 650px is your breakpoint.
+41.5 | 2 | With `min-width: 500px`, 499px shows the first rule and 500px the second.
+42.1 | 1 | `photo-1200.jpg 1200w` says that the file is 1200 pixels wide.
+42.2 | 3 | The map in the footer can wait. The photo in the header cannot.
+42.3 | 5 | `clamp(10px, 50vw, 30px)` is never larger than 30px.
+42.4 | 4 | `width: 320px; aspect-ratio: 16 / 9;` gives a height of 180px.
+42.5 | 5 | From 5 MB to 150 KB means that the photo loads about thirty times faster.
+43.1 | 1 | `padding: var(--space);` reads a variable for the spacing.
+43.2 | 1 | A variable set on `.card` exists only inside cards.
+43.3 | 2 | `--surface` still fits in dark mode. `--white` would then hold black.
+43.4 | 4 | Switch Windows to dark colours, and pages with this query change too.
+43.5 | 4 | Only `--bg` and `--text` get new values. The other rules stay as they are.
+44.1 | 1 | `from { opacity: 0; } to { opacity: 1; }` describes how something fades in.
+44.2 | 1 | `animation: pulse 1s 3` repeats three times instead.
+44.3 | 3 | With `ease`, a spinner would slow down and speed up in every turn.
+44.4 | 5 | Someone who gets dizzy sees a page that fades in instead of flying in.
+44.5 | 1 | A button that changes on hover needs a transition. A loading spinner needs an animation.
+45.1 | 1 | Without it, the text in a field is often small, while the page uses 18px.
+45.2 | 3 | `:invalid` shows an empty required field in red before anybody has typed.
+45.3 | 4 | It also colours radio buttons and sliders.
+45.4 | 5 | "Delete photo" says what will happen. "OK" does not.
+45.5 | 5 | "Save" is filled with colour, and "Cancel" has only a border.
+46.1 | 1 | `body`, then `.button`, then `.button--small`.
+46.2 | 3 | `.card-title` still works when the card moves from the left to the right.
+46.3 | 4 | `button--quiet` is a version of `button`. `button__icon` is a part of it.
+46.4 | 2 | `body { margin: 0; }` removes a gap that you did not ask for.
+46.5 | 5 | `.button` holds the shape, and `.button--red` changes only the colour.
+47.1 | 3 | On the prices page, "Prices" has it and the other links do not.
+47.2 | 4 | `<details><summary>Delivery</summary><p>Two days.</p></details>` is ready to use.
+47.3 | 2 | Without it, a photo of 80px could become 30px beside a long text.
+47.4 | 3 | `border-bottom: 3px solid transparent` keeps the space free for the coloured line.
+47.5 | 1 | `.alert--success` can change the same variable to green.
+48.1 | 1 | The HTML says `class="menu"` and the CSS says `.menue`.
+48.2 | 4 | `* { outline: 1px solid red; }` shows every box and moves nothing.
+48.3 | 5 | An image of 900px or a fixed `width: 600px` often causes it.
+48.4 | 5 | `justify-content` also does nothing on an ordinary `div`.
+48.5 | 2 | You tried 24px in the panel and liked it. Reload, and it is gone, unless it is in your file.
+49.1 | 1 | A caption belongs directly under its photo, not in the middle between two photos.
+49.2 | 1 | 16px beside 40px is clear. 16px beside 19px looks like an accident.
+49.3 | 3 | After 16px, the next step in the scale is 24px, not 18px.
+49.4 | 5 | Boxes with the words "logo", "photo" and "button" are enough.
+49.5 | 1 | 32px above and 8px below ties a heading to its text.
+50.1 | 2 | On a phone, header, picture and cards simply follow each other. That needs no query.
+50.2 | 3 | Without `display: grid`, the line with the columns would have no effect.
+50.3 | 4 | Tab to "Prices" and press Enter: does the page open, and could you see where you were?
+50.4 | 2 | `--bg` changes from white to dark gray, and `background-color: var(--bg)` stays as it is.
+50.5 | 4 | A card with `min-height: 200px` can become 300px when the text grows.
+51.1 | 1 | `console.log("Bye")` prints Bye in the same place.
+51.2 | 1 | `console.log("5 + 5")` prints 5 + 5, and `console.log(5 + 5)` prints 10.
+51.3 | 3 | In the head without `defer`, `document.querySelector("h1")` would find nothing yet.
+51.4 | 4 | Three lines, and the first has a typo: nothing at all is printed.
+51.5 | 4 | `Document.title` fails too. It is `document.title`.
+52.1 | 2 | `const vat = 0.1;` stays the same. `let score = 0;` will change.
+52.2 | 1 | `let n = 10; n = n - 3;` leaves 7 in `n`.
+52.3 | 3 | `maxPlayers` is valid. `max players` and `2players` are not.
+52.4 | 4 | `typeof "true"` is string, and `typeof true` is boolean.
+52.5 | 1 | `let score = 0; score = 5;` is right: `let` once, then only the name.
+53.1 | 1 | `Hi ${name}` between backticks becomes "Hi Ana" if `name` is "Ana".
+53.2 | 3 | `"moon"[1]` is "o", the second letter.
+53.3 | 3 | `"tea".length` is 3, and `"tea "` with a space has 4.
+53.4 | 5 | `a = a.toUpperCase();` stores the new text. Without `a =`, it is lost.
+53.5 | 4 | `"  Kim ".trim()` gives "Kim". Spaces in the middle would stay.
+54.1 | 1 | `14 % 4` is 2, because 12 fits and 2 is left.
+54.2 | 5 | `"7" + 1` is "71", but `Number("7") + 1` is 8.
+54.3 | 3 | `Math.ceil(7.1)` rounds up to 8, and `Math.round(7.4)` gives 7.
+54.4 | 5 | `Number("12")` is 12, but `Number("twelve")` is `NaN`.
+54.5 | 1 | `9 % 2` is 1, so 9 is odd.
+55.1 | 2 | `5 === "5"` is false, because one is a number and one is text.
+55.2 | 3 | `true || false` is true, because one of them is enough.
+55.3 | 4 | "age from 13 to 19" is `age >= 13 && age <= 19`.
+55.4 | 5 | `0` is falsy too, but `"0"` is truthy, because it is text that is not empty.
+55.5 | 6 | `undefined ?? 10` is 10, but `0 ?? 10` stays 0.
+56.1 | 2 | With 95 points, `>= 90` runs, and `>= 60` below it is not even checked.
+56.2 | 5 | `if (city === "Rome")` compares. `if (city = "Rome")` would change the city.
+56.3 | 3 | `5 > 3 ? "yes" : "no"` gives "yes".
+56.4 | 5 | Write `day === "Sat" || day === "Sun"`, with a full comparison on both sides.
+56.5 | 4 | Without `break`, "small" would also run the lines for "medium".
+57.1 | 1 | Writing down a recipe does not cook the meal.
+57.2 | 1 | `closeMenu` alone only names the function. `closeMenu()` runs it.
+57.3 | 2 | In `greet("Ana")`, "Ana" is the argument that fills the parameter.
+57.4 | 3 | `hi("Leo")` uses "Leo", because a given value beats the default.
+57.5 | 5 | `sendMessage` says what happens. `data2` does not.
+58.1 | 1 | `const x = console.log("Hi");` prints Hi, but `x` is `undefined`.
+58.2 | 1 | In `return 5; console.log("End");`, "End" is never printed.
+58.3 | 4 | `total` inside `sum()` is unknown outside. That is why you return it.
+58.4 | 5 | `const half = (n) => n / 2;` makes `half(10)` return 5.
+58.5 | 5 | `(n) => n + 1` works, and so does `(n) => { return n + 1; }`.
+59.1 | 1 | `[10, 20, 30][0]` is 10.
+59.2 | 1 | In a list of 3, the indexes are 0, 1 and 2.
+59.3 | 2 | `unshift` adds at the start instead.
+59.4 | 3 | `["a", "b"].indexOf("a")` is 0, which means "found, in first place".
+59.5 | 5 | After `copy.push("x")`, the original has one item less than the copy.
+60.1 | 1 | "Go through the answers. If one is right, add 1." is pseudocode.
+60.2 | 4 | For "free delivery from 50", test 49, 50 and 51.
+60.3 | 2 | `Math.round(0.754 * 100)` is 75.
+60.4 | 2 | If the percentage is wrong, you look only at `getPercent`.
+60.5 | 2 | `function add(a, b) { a + b; }` has the same problem.
+61.1 | 1 | `for (const letter of "abc")` runs three times.
+61.2 | 2 | For `i < 3`, the sum would be 0 + 1 + 2 = 3.
+61.3 | 2 | A shopping bag is put down once, before the first item goes in.
+61.4 | 5 | `while (true) { rounds++; if (rounds === 3) break; }` runs three times.
+61.5 | 5 | When you search a list, you can use `break` as soon as you have found the item.
+62.1 | 1 | `const dog = { name: "Rex" };` gives `dog.name`, which is "Rex".
+62.2 | 3 | With `const field = "age";`, `user[field]` is the same as `user.age`.
+62.3 | 4 | `people[1].city` is the city of the second person.
+62.4 | 6 | `({ a: 1 }).b` is `undefined`, and there is no error yet.
+62.5 | 1 | A book has a title and an author: object. Ten titles: array.
+63.1 | 2 | Three prices go in and three prices with tax come out.
+63.2 | 3 | `[5, 12, 8].filter((n) => n > 6)` gives `[12, 8]`.
+63.3 | 4 | Check the result with `if (user)` before you use `user.name`.
+63.4 | 2 | `["a", "b"].map((s) => s + "!")` gives `["a!", "b!"]`.
+63.5 | 1 | `(x) => x + 1` returns the value by itself, because it has no braces.
+64.1 | 4 | `document.querySelector(".crad")` with a typo is `null` too. Correct the selector and it works.
+64.2 | 2 | A name such as `<b>Al</b>` is shown exactly like that with `textContent`.
+64.3 | 4 | Print the element first: `console.log(box)`. If you see `null`, check the selector.
+64.4 | 2 | `font-size` becomes `note.style.fontSize = "20px"`.
+64.5 | 1 | Change a heading in the DOM, and the page changes, but your file does not.
+65.1 | 1 | Three clicks run the function three times.
+65.2 | 2 | `addEventListener("click", save)` hands over the function without running it.
+65.3 | 4 | In a list with one listener, it tells you which entry was clicked.
+65.4 | 5 | A counter for remaining letters uses it.
+65.5 | 3 | Click on +, add 1 to `count`, show `count`.
+66.1 | 1 | The first call opens the menu and the second closes it.
+66.2 | 1 | `box.classList.remove("big")` takes it away again.
+66.3 | 2 | The class `error` can change colour, border and icon with one line of JavaScript.
+66.4 | 3 | "Menu, button, expanded" is what people hear.
+66.5 | 3 | `.menu[hidden] { display: none; }` repairs it.
+67.1 | 1 | Writing a card and leaving it in your pocket does not put it on the wall.
+67.2 | 3 | `list.replaceChildren(a, b)` empties it and puts in `a` and `b`.
+67.3 | 3 | Without it, adding a third person to a team of two would show five.
+67.4 | 5 | `<img onerror=...>` in a comment could run code with `innerHTML`.
+67.5 | 2 | A fourth team member is one more line in the list `team`.
+68.1 | 1 | Without it, the page reloads and your message disappears at once.
+68.2 | 1 | Many people press Enter after typing. A click listener would miss that.
+68.3 | 2 | `"5" + 1` gives "51", so use `Number(field.value)` first.
+68.4 | 2 | `if (box.checked)` runs only when the tick is there.
+68.5 | 4 | "Choose a date after today" helps more than "Invalid".
+69.1 | 1 | `cosole.log("Hi")` leads to "cosole is not defined".
+69.2 | 1 | In `order.customer.name`, the empty one may be `order.customer`.
+69.3 | 1 | `console.log("Hi";` without the second bracket stops the whole file.
+69.4 | 3 | Stop inside a loop and watch `total` grow round by round.
+69.5 | 2 | `total: 5` and `count: 5` are clear. Two lines with just 5 are not.
+70.1 | 2 | You remove a task from the list but do not update the page: the visitor still sees it.
+70.2 | 2 | `names.filter((n) => n !== "Ana")` keeps everyone except Ana.
+70.3 | 1 | "Call Ana" may be in the list twice. Only the id tells them apart.
+70.4 | 2 | If `isOpen` is true, `isOpen = !isOpen` makes it false.
+70.5 | 1 | For a phone book, decide first: name, number, and perhaps an id.
+71.1 | 2 | Save the number 5 and you get "5" back.
+71.2 | 3 | `JSON.stringify([1, 2])` is the text "[1,2]", and `JSON.parse` turns it back.
+71.3 | 4 | `localStorage.getItem("theme") ?? "light"` uses "light" on the first visit.
+71.4 | 5 | A chosen theme is harmless. A card number is not.
+71.5 | 1 | Even Firefox and Chrome on the same PC have separate storage.
+72.1 | 1 | `setTimeout(fn, 500)` asks for half a second.
+72.2 | 1 | Even with 0 milliseconds, the timer's function runs after the current code.
+72.3 | 3 | `new Date(2027, 0, 1)` is the first of January.
+72.4 | 2 | `const t = setInterval(tick, 1000); clearInterval(t);`
+72.5 | 4 | 9 May is written "May 9, 2027" in the United States and "2027년 5월 9일" in Korea.
+73.1 | 1 | A parcel number is not the parcel, but it tells you that one is coming.
+73.2 | 2 | `async function load() { await fetch(address); }` is right.
+73.3 | 3 | `[{"id":1}]` arrives as text, and afterwards you can write `data[0].id`.
+73.4 | 3 | `const response = fetch(address);` has the same problem, one line earlier.
+73.5 | 4 | A weather API may have the endpoints `/today` and `/week`.
+74.1 | 1 | `JSON.parse("oops")` inside `try` jumps to `catch`, and the page goes on working.
+74.2 | 2 | `if (!response.ok) { throw new Error("Status " + response.status); }` sends it to your `catch`.
+74.3 | 3 | 404 means that the address is wrong. 500 means that the server itself failed.
+74.4 | 3 | For status 201, it is true. For status 403, it is false.
+74.5 | 5 | A "Loading" sign must disappear after success and after an error.
+75.1 | 1 | `export const tax = 0.1;` works for values too.
+75.2 | 1 | Without `type="module"`, the console says that `import` cannot be used here.
+75.3 | 2 | `(a, b) => a + b` is pure. A function that changes the page is not.
+75.4 | 1 | The address must start with `http://`, not with `file://`.
+75.5 | 4 | Renaming `x` to `price` everywhere is a small refactoring.
+76.1 | 1 | Type "mug" and then delete it: all products must come back.
+76.2 | 2 | `(a, b) => a.age - b.age` puts the youngest first.
+76.3 | 4 | One listener on the list also works for entries that are added later.
+76.4 | 4 | `data-tab="info"` is read with `dataset.tab`.
+76.5 | 1 | `"mug".includes("")` is true, so an empty search shows everything.
+77.1 | 1 | `dialog.show()` opens it too, but without covering the page and without keeping the focus.
+77.2 | 1 | "Keep it" and "Delete" both close the window, and `returnValue` is "no" or "yes".
+77.3 | 2 | `toggle("open", false)` makes sure that the class is gone.
+77.4 | 2 | After closing, Enter opens the menu again, because its button has the focus.
+77.5 | 3 | `<details>` can already be opened with Enter, without a line of JavaScript.
+78.1 | 3 | An empty required field shows no bubble any more, but `field.checkValidity()` is still `false`.
+78.2 | 5 | "Too short" after the first letter is annoying. After leaving the field, it helps.
+78.3 | 2 | `<input aria-describedby="date-hint">` belongs to `<p id="date-hint">Day and month</p>`.
+78.4 | 6 | Two quick clicks on "Pay" must not mean paying twice.
+78.5 | 5 | If name and email are wrong, the cursor goes into the name first.
+79.1 | 1 | "Add contact page" is one saved state that you can return to.
+79.2 | 1 | Git works without the internet. GitHub needs it.
+79.3 | 3 | In GitHub Desktop, the button is called "Push origin".
+79.4 | 4 | "Correct opening hours" is useful in a year. "Changes" is not.
+79.5 | 5 | Change the password itself, because others may already have seen it.
+80.1 | 1 | If the price of product 2 changes, `[2, 5]` is still right.
+80.2 | 3 | `toggle(2)` twice in a row leaves the list with the same ids.
+80.3 | 4 | "Mute, toggle button, pressed" means that the sound is off.
+80.4 | 6 | A page that says "0 products" after an error makes people believe that the shop is empty.
+80.5 | 1 | Clear the search field, and the same calculation gives all six products.
+81.1 | 1 | "Guests should reserve a table" already tells you what the main button says.
+81.2 | 3 | A design for three short words breaks when the real heading has twelve.
+81.3 | 3 | "Guitar lessons for adults in Leeds" beats "Welcome to my world of music".
+81.4 | 5 | For the name `ana`, it would be `ana.github.io`.
+81.5 | 2 | Home, projects and contact can be online in a week. Twenty pages may never be.
+82.1 | 2 | `<a href="#results">Skip to results</a>` works the same way on a search page.
+82.2 | 1 | Contact gets its own title and description, but the same footer.
+82.3 | 1 | Make the buttons round once, and they are round on all pages.
+82.4 | 4 | Search all files for the old menu and replace it everywhere.
+82.5 | 4 | A wrong link in the header of page one would also be on pages two and three.
+83.1 | 1 | "Fresh bread at your door by seven" also talks about the visitor.
+83.2 | 3 | `<a class="button" href="projects.html">` leads to the projects.
+83.3 | 3 | "Open menu" stays on the page, so it is a `<button>`.
+83.4 | 4 | If someone answers "something with coffee?", make the heading clearer.
+83.5 | 2 | After reading about you, the visitor can write at once.
+84.1 | 1 | Project number four is five more lines in `projects.js`.
+84.2 | 4 | A "Like" button that `render()` builds again loses the focus in the same way.
+84.3 | 2 | "Guests could not find the opening hours. I moved them to the top." says more than "HTML, CSS".
+84.4 | 5 | It can contain a list of links to the projects.
+84.5 | 3 | `new Set([1, 1, 1]).size` is 1.
+85.1 | 1 | A letter needs a post office. The form service is yours.
+85.2 | 4 | Before publishing, search all files for `practice.example`. There should be no result.
+85.3 | 5 | Look at such messages now and then, because a real one may be among them.
+85.4 | 3 | With JavaScript blocked, the form still opens the thank-you page of the service.
+85.5 | 3 | Call `form.reset()` only after success, never in `catch`.
+86.1 | 1 | First only the spacing on all pages, then only the focus styles.
+86.2 | 2 | With a header of 64px, `scroll-margin-top: 80px` leaves a little air.
+86.3 | 3 | Long web addresses in a comment cause the same problem.
+86.4 | 5 | "This page does not exist" with a link home is better than a dead end.
+86.5 | 4 | A logo in black letters disappears on a dark header.
+87.1 | 1 | A tool sees that alt text exists. It cannot tell that "photo" is a poor description.
+87.2 | 1 | An English page needs `lang="en"`.
+87.3 | 2 | "Bike repair in Leeds" as a title helps someone who searches for exactly that.
+87.4 | 3 | A new page needs one more `<url>` line in it.
+87.5 | 3 | Search for `site:your-address` to see which pages are already known.
+88.1 | 2 | An LCP of 4 s, an INP of 90 ms and a CLS of 0.02 would point to the loading time.
+88.2 | 2 | A banner that appears late and pushes the text down makes the value worse.
+88.3 | 1 | If the list showed 3 MB of JavaScript and small photos, you would start with the scripts.
+88.4 | 4 | After changing the menu, the same six points find a broken link.
+88.5 | 5 | You see someone tap on a picture that is not a link. Now you know what to change.
+89.1 | 1 | Switch off your PC, and your site is still there.
+89.2 | 1 | Everyone can read the code, so no password may be in it.
+89.3 | 4 | `Style.css` and `style.css` are also two different files online.
+89.4 | 6 | Correct one word, commit "Fix typo", push, and wait a few minutes.
+89.5 | 4 | A private window also shows the page without stored copies.
+90.1 | 1 | First tell GitHub which name belongs to you, and then point the name to GitHub.
+90.2 | 1 | `www` is the name and `leo.github.io` is the value.
+90.3 | 1 | A dishonest shop can have HTTPS too. It only means that nobody reads along on the way.
+90.4 | 3 | On the good page, the path is `style.css`. On the broken one, someone wrote `/css/style.css`.
+90.5 | 5 | A page for a friend's band teaches you more than reading about ten frameworks.

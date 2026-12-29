@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "shell": 2,
+  "sha256": "6bf6d8df0d3dca81b1186f55e2799fe8f9df853646c5a2193a43bbe04f5160b1",
+  "notes": [
+    "Corrected lessons, quizzes and practice checks after a full review of the course",
+    "Every quiz has a question where you type the answer, and every mistake gets an explanation, another example and a link to the lesson",
+    "Mixed reviews every tenth day need 3 right answers from today and 3 from earlier days",
+    "Four new projects that start with a blank page, and a final challenge with your own website",
+    "The app now updates itself"
+  ]
+}
