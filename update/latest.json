@@ -1,12 +1,15 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "shell": 2,
-  "sha256": "6bf6d8df0d3dca81b1186f55e2799fe8f9df853646c5a2193a43bbe04f5160b1",
+  "sha256": "d69b397c74b814b00a7437bb6dfa2d043aa33f9bfc3c6cd00aeb117ee20799f6",
   "notes": [
-    "Corrected lessons, quizzes and practice checks after a full review of the course",
-    "Every quiz has a question where you type the answer, and every mistake gets an explanation, another example and a link to the lesson",
-    "Mixed reviews every tenth day need 3 right answers from today and 3 from earlier days",
-    "Four new projects that start with a blank page, and a final challenge with your own website",
-    "The app now updates itself"
+    "Typed answers are graded precisely: spaces, capital letters and quotes count where they matter in real code.",
+    "Practice results belong to the code you checked, and Reset can be undone.",
+    "Export a practice as a project folder that works outside the app, or save it as one file.",
+    "A larger preview, an adjustable border, and an Editor, Preview and Checks switch on small screens.",
+    "Clear messages when saving fails, and a look into a backup before you load it.",
+    "Mixed reviews show two bars. After a second failed attempt you get a worked example and another question.",
+    "Corrected lessons and practices on days 30, 33, 38, 50, 70, 73, 80, 82, 84, 89 and 90, and tasks for your own computer on ten days.",
+    "The final project keeps a dated copy of your own assessment."
   ]
 }

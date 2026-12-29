@@ -1,0 +1,489 @@
+1.3
+> To turn the word Bye into a paragraph, write three things in a row: the opening tag, the word, the closing tag with its slash. Together: `<p>Bye</p>`.
+? Write a paragraph that contains only the word Yes. Include both tags.
+~ <p>Yes</p>
+= The closing tag has a slash: `</p>`.
+2.1
+> A page about bread needs its most important heading. That is level one, so the tag is `h1`: `<h1>Bread</h1>`.
+? A page about bikes has a part about repairs. Write the heading one level below the main heading, with the text Repairs.
+~ <h2>Repairs</h2>
+= One level below `<h1>` is `<h2>`.
+3.3
+> A page has two big parts. The title for the browser tab is information about the page, so it goes into `<head>`. A paragraph is something visitors see, so it goes into `<body>`.
+? Type the opening tag of the element that holds information about the page, such as its title.
+~ <head>
+= `<head>` holds what the browser needs to know, and `<body>` holds what visitors see.
+4.1
+> In `<p>Open on Sunday</p>`, the word Sunday is important. Put `<strong>` straight before the word and `</strong>` straight after it: `<p>Open on <strong>Sunday</strong></p>`.
+? Rewrite `<p>Bring your ticket</p>` so that the word your is marked as important.
+~ <p>Bring <strong>your</strong> ticket</p>
+= Only the important word stands between the two tags, and the spaces stay outside.
+5.2
+> The list `<ol><p>Mix</p></ol>` is wrong, because the children of a list must be `<li>`. Replace the inner tags and keep the list: `<ol><li>Mix</li></ol>`.
+? This list is wrong: `<ul><b>Eggs</b></ul>`. Type the correct version, without bold text.
+~ <ul><li>Eggs</li></ul>
+= Every entry of a list is an `<li>`.
+6.1
+> A link needs the address in `href` and the text between the tags. For the page `team.html`: `<a href="team.html">Team</a>`.
+? Write a link to your own page `prices.html` with the text Prices.
+~ <a href="prices.html">Prices</a>
+= The address goes into `href`, and the visible text goes between the tags. Quotes around the value are not always required, but we always write them.
+7.1
+> The picture `images/sun.png` is chosen with the attribute `src`: name, equals sign, value in quotes. So: `src="images/sun.png"`.
+? An `<img>` should show the file `images/boat.jpg`. Type the attribute for it, with its value.
+~ src="images/boat.jpg"
+= `src` is short for source.
+8.3
+> You are in `blog/post.html` and want `images/sun.png`, which lies next to the folder `blog`. Leave `blog` first: `../`. Then go down: `images/sun.png`. Together: `../images/sun.png`.
+? You are in `shop/cart.html`. The file `logo.svg` is in the folder `icons`, which lies next to the folder `shop`. Type the path.
+~ ../icons/logo.svg
+= First one folder up with `../`, then down into `icons`.
+9.2
+> `<div class="nav">` holds a menu. HTML has an element with exactly this meaning, so the class is no longer needed: `<nav>`.
+? A page uses `<div class="header">`. Type the opening tag of the element that has this meaning by itself.
+~ <header>
+= `<header>` is the introduction of a page or section. Do not confuse it with `<head>`.
+10.3
+> The page has `<section id="team">`. A link to a place on the same page starts with `#`, followed by the id: `<a href="#team">Team</a>`.
+? Further down the page there is `<section id="prices">`. Write a link to it with the text Prices.
+~ <a href="#prices">Prices</a>
+= `#` followed by the id points to that element.
+11.4
+> A table has 4 columns. A cell with `colspan="2"` takes the place of two, so 4 − 2 = 2 cells are left.
+? A table has 6 columns. One row starts with a cell that has `colspan="2"`. How many more cells does the row need? Type a number.
+~ 4
+= 6 − 2 = 4.
+12.4
+> For `<input id="a" name="city">` and the text Rome, the browser sends name and value: `city=Rome`. The `id` is not sent.
+? A form contains `<input id="field1" name="colour">`, and a visitor types blue. What is sent? Type it as name=value.
+~ colour=blue
+= The `name` is sent, not the `id`.
+13.1
+> Radio buttons belong together only if their `name` is identical. If the first has `name="day"`, the second needs `name="day"` too, letter by letter.
+? The first of two radio buttons has `name="colour"`. Type the attribute that the second one needs, so that only one of them can be selected.
+~ name="colour"
+= The same `name` makes them one group.
+14.1
+> A field can carry rules as attributes. One single word, such as `disabled`, switches a rule on. The word that forbids an empty field is `required`: `<input name="email" required>`.
+? This textarea may stay empty, but it should not: `<textarea name="message"></textarea>`. Type the attribute it needs.
+~ required
+= The browser then asks for a text before it sends the form.
+15.2
+> `class="box red"` contains one space, so it gives two classes: `box` and `red`.
+? How many classes does `class="menu open"` give an element? Type a number.
+~ 2
+= A space separates two classes.
+16.1
+> An attribute without a value is a switch. A sound with `<audio src="a.mp3">` has no buttons. Adding the word `controls` shows them.
+? This sound cannot be started by visitors: `<audio src="song.mp3"></audio>`. Type the missing attribute.
+~ controls
+= `controls` shows the buttons for play, pause and volume.
+17.1
+> Signs that HTML itself uses are written as a code between `&` and `;`. The sign > stands for "greater than", so its code is `&gt;`.
+? You want to show the sign & as text on a page. Type the code for it.
+~ &amp;
+~ &#38;
+= "amp" is short for ampersand, the name of this sign.
+18.5
+> The words in the browser tab come from `<title>`, which stands in the head: `<title>Contact</title>`.
+? Write the element that puts the words Opening hours in the browser tab.
+~ <title>Opening hours</title>
+= `<title>` is in the head and is not shown on the page itself.
+19.3
+> In `<p>Very <em>nice<em></p>`, the second `<em>` opens again instead of closing. A closing tag has a slash: `</em>`.
+? After this line, everything looks like a heading: `<h2>Prices<h2>`. Type the tag that the second `<h2>` should be.
+~ </h2>
+= Without the slash, a second element is opened.
+20.1
+> Ask whether the order matters. For a shopping list it does not, so the list is `<ul>`. For a ranking it does, so the list is `<ol>`.
+? The things to pack for a trip have no order. Type the opening tag of the right list.
+~ <ul>
+= "ul" is short for unordered list.
+21.1
+> A declaration has a property, a colon and a value. For a gray background: `background-color: gray;`.
+? Type the declaration that gives an element a yellow background, as it would stand inside `p { }`.
+~ background-color: yellow;
+~ background: yellow;
+= `color` is for the text, and `background-color` is for the surface behind it.
+22.1
+> `class="big"` in the HTML becomes `.big` in the CSS. The dot means "class".
+? Type the selector for every element with `class="price"`.
+^ selector <p class="price" data-yes>a</p><div class="price new" data-yes>b</div><p id="price">c</p><p>d</p>
+~ .price
+= The dot stands only in the CSS, not in the HTML.
+23.2
+> A hex code has two digits each for red, green and blue. `00` means nothing and `ff` means everything. Pure green is therefore `#00ff00`.
+? Type the hex code with six digits for pure red.
+~ #ff0000
+= Everything for red, nothing for green and blue.
+24.5
+> The property for the direction of text is `text-align`. To put text at the right edge: `text-align: right`.
+? Type the declaration that puts the text of a paragraph at the right edge.
+~ text-align: right
+= `text-align` moves the text inside its box.
+25.5
+> 1rem is the root font size, here 16px. For 40px, calculate 40 / 16 = 2.5, so the value is `2.5rem`.
+? Assume the root font size is 16px. Convert 32px to rem and type the value with its unit.
+~ 2rem
+= 32 / 16 = 2.
+26.5
+> With two values, the first is for top and bottom, and the second for left and right. For 4px and 10px: `padding: 4px 10px`. The space between the two values is needed.
+? Type the short declaration for a margin of 16px at the top and bottom and 0 at the sides.
+~ margin: 16px 0
+= Top and bottom come first, then the sides.
+27.1
+> With default sizing, padding is added on both sides. A box with `width: 100px` and `padding: 10px` is 100 + 10 + 10 = 120px wide.
+? A box has `width: 300px`, `padding: 15px` and no border, with default sizing. How wide is it in pixels?
+~ 330px
+= 300 + 15 + 15 = 330.
+28.3
+> `border-radius` rounds the corners. For slightly round corners: `border-radius: 8px`. When the radius is half of the side or more, a square becomes a circle.
+? Type the declaration that gives a box corners with a radius of 12px.
+~ border-radius: 12px
+= One value is for all four corners.
+29.1
+> Compare how specific the rules are. A class beats an element name, whatever the order. If both are classes, the later one wins.
+? A page contains `<p class="info">`. The rules are `.info { color: blue; }` and then `.info { color: gray; }`. Type the colour of the text.
+~ gray
+~ grey
+= Both selectors are equally strong, so the later rule wins.
+30.4
+> `.menu a` means: first find the class `menu`, then every link somewhere inside it. A `>` in between is stricter: `.menu > a` finds only direct children.
+? Type a selector for links that are direct children of an element with the class `box`. Links deeper inside must not be selected.
+^ selector <a href="#">out</a><div class="box"><a href="#" data-yes>in</a><p><a href="#">deep</a></p></div><a href="#" class="boxa">z</a>
+~ .box > a
+= `>` allows no element in between. A space allows any depth.
+31.4
+> Emmet turns short forms into code when you press Tab. `ul>li*3` gives a list with three items, and `.card` gives a `div` with this class.
+? Type the Emmet short form for a list `ul` with five `li` items.
+~ ul>li*5
+= `>` means "inside", and `*5` means "five times".
+32.3
+> `inline` ignores width, and `block` starts a new line. `inline-block` has both advantages: it keeps its size and stays in the line.
+? A `span` ignores its `width`. It should stand alone on its own line and use the width. Type the declaration for it.
+~ display: block
+= A block has its own line and accepts a width.
+33.4
+> `gap` belongs to the flex container. For 12px between all items: `gap: 12px`. With two values, the first is for rows and the second for columns.
+? The items of a flex container touch each other. Type the declaration that puts 8px between them, in both directions.
+~ gap: 8px
+~ gap: 8px 8px
+= One value counts for both directions.
+34.3
+> Flex items have three numbers: grow, shrink and a starting size. A 0 switches one off. `flex-grow: 0` forbids growing.
+? In a flex row, one field should take all the free space. Type the declaration that lets it grow.
+^ decl
+~ flex-grow: 1
+~ flex: 1
+~ flex: 1 1 0
+~ flex: 1 1 auto
+= Every number above 0 allows it to grow.
+35.2
+> `repeat(3, 1fr)` stands for three equal columns: first how many, then a comma, then the size.
+? Write `100px 100px 100px` in its short form.
+~ repeat(3, 100px)
+= First the number, then the size.
+36.3
+> Count how often a letter stands in one row. In `"a a a" "b c c"`, area `a` has three columns and `c` has two.
+? The areas are `"head head head" "menu text text"`. How many columns does `text` cover? Type a number.
+~ 2
+= The word stands twice in its row.
+37.2
+> `position: sticky` needs an edge, such as `top: 0`. `position: fixed` stays at the same place of the window from the beginning.
+? A chat button has `bottom: 16px` and should always stay at the same place of the window. Type the missing declaration.
+~ position: fixed
+= A fixed element does not scroll with the page.
+38.1
+> A state is written directly behind the element with one colon. A button under the mouse is `button:hover`.
+? Type the selector for a `button` that somebody reached with the keyboard and that should show its focus.
+~ button:focus-visible
+= `:focus-visible` applies when the focus should be visible, for example after Tab.
+39.3
+> `transform` moves only the picture of an element. Down is positive and up is negative on the vertical axis: `translateY(10px)` moves down by 10px.
+? Type a declaration that moves a card down by 4px without moving its neighbours.
+~ transform: translateY(4px)
+~ transform: translate(0, 4px)
+~ translate: 0 4px
+= The neighbours stay because the space of the card in the layout does not change.
+40.4
+> Browsers give some elements space of their own. Setting it to 0 removes it. The space inside a list, for example, goes away with `padding: 0`.
+? The points of a menu made from `ul` are gone, but it still starts 40px from the left. Type the declaration that removes this inner space.
+~ padding: 0
+~ padding-left: 0
+= Browsers give lists a padding on the left, for the points.
+41.2
+> The condition stands in brackets after `@media`. From 1000px on: `@media (min-width: 1000px)`. Up to 1000px: `@media (max-width: 1000px)`.
+? Type the start of a media query that applies up to a window width of 500px, from `@media` to the closing bracket.
+~ @media (max-width: 500px)
+~ @media (width <= 500px)
+= `max-width` is the largest width at which the rules apply.
+42.3
+> `clamp()` has three values: the smallest, the wish, the largest. `clamp(10px, 4vw, 30px)` is never below 10px and never above 30px.
+? What is the smallest size that `clamp(1.25rem, 3vw, 3rem)` can give?
+~ 1.25rem
+= The first value is the lower limit.
+43.1
+> A variable is defined with two dashes and used with `var()`. For `--line: gray;`, a use is `border-color: var(--line)`.
+? The stylesheet contains `--paper: ivory;`. Type the declaration that uses it as the background colour.
+~ background-color: var(--paper)
+~ background: var(--paper)
+= The name in `var()` includes the two dashes.
+44.2
+> An animation takes a name, a time and how often it runs. `animation: spin 2s 3` runs three times. The word `infinite` in place of the 3 makes it run forever.
+? An animation named `fade` should take 1 second and run once. Type the time as a CSS value.
+^ value
+~ 1s
+~ 1000ms
+= CSS times need a unit, `s` or `ms`.
+45.3
+> Some properties change a whole control. `accent-color: green` colours checkboxes, radio buttons and sliders.
+? A textarea should not be resized by visitors. The value is `none`. Type the name of the property.
+~ resize
+= `resize: none` removes the handle. Often `resize: vertical` is kinder.
+46.3
+> In BEM, a version of a component gets two hyphens: the small version of `button` is `button--small`. A part of it gets two underscores: `button__icon`.
+? A component has the class `menu`. Type the class for its dark version, named as in BEM.
+~ menu--dark
+= Two hyphens mean "a version of".
+47.2
+> `<details>` opens and closes by itself. Its first child is the line people click.
+? Inside `<details>`, one element holds the line that is always visible. Type its opening tag.
+~ <summary>
+= The rest of `<details>` appears after a click on `<summary>`.
+48.4
+> Properties such as `justify-content` work only on flex and grid containers. When they do nothing, look at `display` first. `display: flex` or `display: grid` switches them on.
+? `.page { grid-template-columns: 1fr 2fr; }` has no effect, and `.page` is an ordinary `div`. Type the declaration that makes the columns work.
+~ display: grid
+~ display: inline-grid
+= Columns need a grid container.
+49.3
+> The scale has 4, 8, 16, 24, 32, 48 and 64. If 16px is too large, take the step before it: 8px. Do not invent 13px.
+? Your spacing scale is 4, 8, 16, 24, 32, 48 and 64 pixels. A gap of 32px is too large. Type the next value to try.
+~ 24px
+= Move one step on the scale.
+50.5
+> A box with `width: 300px` sticks out on a small phone. Replacing the line with `max-width: 300px` keeps the limit but lets the box become narrower.
+? A card has `width: 600px` and sticks out on phones. Which declaration should replace it, so that the card is at most 600px wide but can be narrower? Type it.
+~ max-width: 600px
+= A maximum is a limit, not a fixed size.
+51.5
+> JavaScript names must be written exactly. `console.Log("A")` fails because of the capital L. Correct: `console.log("A");`.
+? `console.log(Hello);` causes an error, because Hello should be a text. Type the corrected line.
+~ console.log("Hello");
+= Text needs quotes. Without them, JavaScript looks for a variable.
+52.2
+> Work out the right side first, then store it. After `let n = 3; n = n * 2;`, `n` is 6.
+? What is `count` after `let count = 10; count = count - 3;`?
+~ 7
+= 10 − 3 is calculated first and then stored in `count`.
+53.2
+> Counting starts at 0. In `"tea"`, position 0 is t, position 1 is e and position 2 is a.
+? What is `"moon"[3]`? Type the letter.
+^ js
+~ "n"
+~ n
+= m is 0, o is 1, o is 2 and n is 3.
+54.1
+> `%` gives what is left over. 14 contains 4 three times, which is 12, and 2 is left. So `14 % 4` is 2.
+? What is `20 % 6`?
+~ 2
+= 6 fits three times into 20. That is 18, and 2 is left.
+55.3
+> "At least 10" is `x >= 10`, and "less than 20" is `x < 20`. Both must be true, so join them with `&&`: `x >= 10 && x < 20`.
+? Write the condition "x is less than 0 or more than 100".
+~ x < 0 || x > 100
+~ x > 100 || x < 0
+~ 0 > x || x > 100
+~ x > 100 || 0 > x
+~ x < 0 || 100 < x
+~ 100 < x || x < 0
+~ 0 > x || 100 < x
+~ 100 < x || 0 > x
+= One of the two is enough, so the sign is `||`.
+56.2
+> One `=` stores a value, and three compare. To ask whether `n` is 7: `n === 7`.
+? `if (city = "Rome")` does not compare. Type the correct condition, without `if` and brackets.
+~ city === "Rome"
+~ "Rome" === city
+= `===` compares, and text needs quotes.
+57.2
+> A function runs when its name is followed by round brackets. `function sayHi() { }` only describes it, and `sayHi();` runs it.
+? Type the line that calls the function `closeMenu`.
+~ closeMenu();
+= Without the brackets, nothing happens.
+58.4
+> For `const half = (n) => n / 2;`, put the number in place of `n`: `half(8)` is 8 / 2, which is 4.
+? `const plusTwo = (n) => n + 2;` What does `plusTwo(9)` return?
+~ 11
+= 9 takes the place of `n`.
+59.1
+> A list also starts at 0. In `["x", "y"]`, `[0]` is `"x"` and `[1]` is `"y"`.
+? What is `["red", "green", "blue"][2]`?
+~ "blue"
+~ blue
+= Position 2 is the third entry.
+60.3
+> Work from the inside out. 1 / 3 is 0.333…, times 100 is 33.3…, and `Math.round` gives 33.
+? What is `Math.round((1 / 8) * 100)`? Halves are rounded up.
+~ 13
+= 0.125 × 100 is 12.5, and that is rounded up to 13.
+61.2
+> Write down each round. For `i = 1; i <= 3`, `sum` becomes 1, then 3, then 6.
+? `let sum = 0; for (let i = 0; i < 3; i++) { sum += 5; }` What is `sum` at the end?
+~ 15
+= The loop runs three times and adds 5 each time.
+62.2
+> With a dot, the name is fixed: `shirt.size`. With square brackets, the name comes from a variable. If `part` is `"size"`, then `shirt[part]` reads `size`.
+? The variable `field` holds the name of a property. Type the expression that reads this property of the object `user`.
+~ user[field]
+= No quotes, because `field` is a variable.
+63.4
+> `map` makes a new list with one result for each entry. `[1, 2].map((n) => n + 10)` gives `[11, 12]`.
+? What is `[2, 4].map((n) => n - 1)`? Type the whole array with its brackets.
+~ [1, 3]
+= Each entry becomes smaller by 1, and the result is a list again.
+64.4
+> CSS names with a hyphen lose it in JavaScript, and the next letter becomes a capital: `font-size` becomes `fontSize`. So: `box.style.fontSize = "20px";`.
+? Type the line that sets the text colour of the element in the variable `box` to blue.
+~ box.style.color = "blue";
+= The value is a text, so it needs quotes.
+65.4
+> Events have short names: `click` for a click, `submit` for a form, `input` for each letter. `change` fires when somebody leaves a field after changing it.
+? Type the name of the event that fires when a form is sent.
+~ submit
+~ "submit"
+= It is an event of the form, not of the button.
+66.2
+> `classList` has methods to change classes. To add `new`: `card.classList.add("new");`. The name stands without a dot.
+? Type the line that removes the class `open` from the element in the variable `menu`.
+~ menu.classList.remove("open");
+= `remove` is the opposite of `add`.
+67.1
+> A new element exists only in memory until you put it somewhere. `page.append(p);` puts `p` at the end of `page`.
+? `const row = document.createElement("tr");` was called, but nothing appears. Type the line that puts `row` at the end of `table`.
+~ table.append(row);
+~ table.appendChild(row);
+= First the parent, then the new child in the brackets.
+68.4
+> A text field has `.value`. A checkbox has `.checked`, which is `true` or `false`.
+? The variable `field` holds a text field. Type the expression that gives the text in it.
+~ field.value
+= What a visitor typed is in `value`.
+69.1
+> The message names the word that JavaScript could not find. For `const name = "Ana"; console.log(nmae);`, it is `nmae`, not `name`.
+? `const price = 9; console.log(prise);` Which name will the ReferenceError mention?
+~ prise
+~ "prise"
+~ prise is not defined
+= It mentions the name that does not exist.
+70.2
+> `filter` keeps the entries for which the condition is true. To remove the entry with id 8, keep all the others: `t.id !== 8`.
+? Complete `guests = guests.filter((g) => ...)` so that only guests whose `coming` is `true` stay. Type only the condition.
+~ g.coming
+~ g.coming === true
+~ true === g.coming
+= The condition is true for the entries you want to keep.
+71.3
+> `getItem` gives back text, or `null` if there is nothing. After `localStorage.setItem("name", "Ana")`, `getItem("name")` returns `"Ana"`.
+? `localStorage.setItem("level", "3")` was called. What does `localStorage.getItem("level")` return? Think of the type.
+~ "3"
+= Storage keeps only text, so the result is `"3"` and not the number 3.
+72.3
+> Months start at 0: January is 0, February is 1, and March is 2.
+? Type the number that belongs in place of the question mark for a day in December: `new Date(2027, ?, 24)`.
+~ 11
+= The twelfth month has the number 11.
+73.4
+> `fetch(address)` alone gives a promise. Inside an `async` function, `const answer = await fetch(address);` waits for the answer.
+? Inside an `async` function, `const response = fetch(url);` gives you a promise. Type the corrected line.
+~ const response = await fetch(url);
+= `await` stands directly before the thing you wait for.
+74.4
+> `fetch` fails only without a connection. A 404 is an answer too, so you have to look at it. `response.status` is the number, and `response.ok` says whether it is between 200 and 299.
+? The variable `response` holds an answer. Type the expression that gives the number, for example 404.
+~ response.status
+= `status` is the number, and `ok` is only true or false.
+75.1
+> `export` stands before what other files may use: `export const tax = 0.1;`. The other file fetches it with `import`.
+? `prices.js` exports `total`. Complete the line in `main.js`: `... { total } from "./prices.js";`. Type the missing word.
+~ import
+= One file exports, and the other one imports.
+76.2
+> The calculation decides the order. `a.age - b.age` sorts from small to large, and `b.age - a.age` from large to small.
+? Products should be sorted by `price`, lowest first. Complete `(a, b) => ...`. Type only the calculation.
+~ a.price - b.price
+= `a` minus `b` puts the smaller number first.
+77.1
+> `<dialog>` has its own methods. `dialog.show()` opens it as part of the page, and `dialog.showModal()` opens it above everything else.
+? The variable `dialog` holds an open `<dialog>`. Type the line that closes it.
+~ dialog.close();
+= `close()` also gives the focus back.
+78.3
+> A field and a text are connected by the id. For `<p id="hint">`, the field gets `aria-describedby="hint"`.
+? The help text is in `<p id="password-help">`. Type the attribute that connects the field with it.
+~ aria-describedby="password-help"
+= The value is the id, without `#`.
+79.3
+> A change takes two steps. Commit stores it on your computer, and push sends it to GitHub.
+? You changed a file and want to store this state on your own computer, with a message. What is this step called? Type one word.
+~ commit
+~ git commit
+= Commit first, then push.
+80.2
+> `toggle(4)` on `[4, 6]` finds 4 and removes it, which leaves `[6]`. A new number is added at the end.
+? `favourites` is `[1, 3]`. `toggle(4)` runs and then `toggle(1)`. What is in the list? Type it with square brackets.
+~ [3, 4]
+= 4 is added at the end, and then 1 is removed.
+81.4
+> For the user name `ana`, the repository has to be called `ana.github.io`, without `https://`.
+? Your GitHub name is `mina-bakes`. Type the repository name for the shortest address.
+~ mina-bakes.github.io
+= User name, then `.github.io`.
+82.1
+> The main part has an id, such as `id="content"`. The first link of the page leads to it: `<a href="#content">Skip menu</a>`.
+? The page has `<main id="content">`. Write a skip link with the text Skip menu. It needs no class.
+~ <a href="#content">Skip menu</a>
+= The value of `href` is `#` and the id of `main`.
+83.2
+> A tag can have several attributes, with a space between them and in any order: `<a class="link" href="team.html">`.
+? Write the opening tag of a link to `projects.html` with the class `card`.
+~ <a class="card" href="projects.html">
+= The order of the attributes does not matter, but the space between them does.
+84.5
+> A `Set` keeps each value once. `new Set(["a", "a", "b"])` holds `"a"` and `"b"`, so its size is 2.
+? What does `new Set(["html", "css", "html", "js"]).size` give?
+~ 3
+= `"html"` counts only once.
+85.2
+> The service gives your form a code. The address is always `https://formspree.io/f/` and then the code.
+? Formspree has given your form the code `mnopqrst`. Type the address that belongs in `action`.
+~ https://formspree.io/f/mnopqrst
+= Copy the code exactly, or your messages go nowhere.
+86.3
+> A long word has no place to break. `overflow-wrap: break-word` allows a break inside it when there is no other way.
+? A picture is wider than the phone. Type the declaration that keeps it at most as wide as its container.
+~ max-width: 100%
+= 100% is the width of the container.
+87.2
+> The language stands in the first tag as a short code: `lang="fr"` for French, `lang="en"` for English. Small letters are usual.
+? A page is written in German, and its first tag is only `<html>`. The code for German is de. Type the missing attribute.
+~ lang="de"
+~ lang="de-DE"
+= Screen readers then use the right pronunciation.
+88.1
+> Good values are an LCP up to 2.5 s, an INP up to 200 ms and a CLS up to 0.1. Compare each value with its limit.
+? A page has an LCP of 4.8 s, an INP of 120 ms and a CLS of 0.03. Type the short name of the value that is not good yet.
+~ LCP
+~ Largest Contentful Paint
+= 4.8 s is above the limit of 2.5 s.
+89.3
+> Online, `Logo.PNG` and `logo.png` are two files. The page has to use the name exactly as the file has it, letter by letter.
+? A picture works on your PC but not online. The file is `images/Shop-Front.jpg` and the page asks for `images/shop-front.jpg`. Type the path that the page should use, without renaming the file.
+~ images/Shop-Front.jpg
+= Windows ignores capital letters in file names. The web server does not.
+90.2
+> A CNAME entry says "this name stands for that name". An A entry points a name to a number, the IP address.
+? Which kind of DNS entry points a name directly to an IPv4 address such as 192.0.2.7? Type its one letter.
+~ A
+~ A record
+= A stands for address. CNAME points to another name.

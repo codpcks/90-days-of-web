@@ -5,7 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 
-const SHELL = 2; // raise it when lessons need something new from main.cjs or preload.cjs
+const SHELL = 3; // raise it when lessons need something new from main.cjs or preload.cjs
 const LIVE = 'https://raw.githubusercontent.com/codpcks/90-days-of-web/main/update/';
 const BASE = (!app.isPackaged && process.env.WEB90_UPDATES) || LIVE;
 const BUILT_IN = { version: require('./package.json').version, file: path.join(__dirname, 'index.html') };
@@ -44,10 +44,12 @@ async function check() {
     set({ state: 'downloading' });
     const page = await get(`${m.version}.html`);
     if (hash(page) !== m.sha256) return set({ state: 'damaged' });
-    fs.mkdirSync(dir(), { recursive: true });
-    fs.writeFileSync(path.join(dir(), `${m.version}.html`), page);
-    write({ ...read(), version: m.version, sha256: m.sha256 });
-    for (const f of fs.readdirSync(dir())) if (f.endsWith('.html') && f !== `${m.version}.html` && path.join(dir(), f) !== running.file) fs.rmSync(path.join(dir(), f), { force: true });
+    try {
+      fs.mkdirSync(dir(), { recursive: true });
+      fs.writeFileSync(path.join(dir(), `${m.version}.html`), page);
+      write({ ...read(), version: m.version, sha256: m.sha256 });
+    } catch (e) { console.error('Update:', e.message); return set({ state: 'disk' }); }
+    try { for (const f of fs.readdirSync(dir())) if (f.endsWith('.html') && f !== `${m.version}.html` && path.join(dir(), f) !== running.file) fs.rmSync(path.join(dir(), f), { force: true }); } catch { /* old files do no harm */ }
     set({ state: 'ready', version: m.version, notes });
   } catch (e) { console.error('Update:', e.message); set({ state: 'offline' }); } finally { busy = false; }
 }

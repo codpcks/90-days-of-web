@@ -146,12 +146,12 @@
 30.1 | 2 | For a business card: first the card's width, then the logo's place, then the text size.
 30.2 | 3 | A wide photo in a square stays natural, and only its sides are cut off.
 30.3 | 4 | Going from 8px to 24px of padding often helps more than a new colour.
-30.4 | 2 | `.menu a` styles only links in the menu.
+30.4 | 2 | `.menu a` styles every link in the menu, also one inside a list inside the menu. `.menu > a` would miss that one.
 30.5 | 3 | The automatic margins on both sides share the free space equally.
 31.1 | 2 | If you open only `index.html`, VS Code does not show `style.css` beside it.
-31.2 | 4 | A dot on the tab in VS Code means "not saved yet". Press Ctrl + S.
-31.3 | 4 | Save the file, and the browser window next to it changes by itself.
-31.4 | 3 | `ul>li*3` and Tab writes a list with three items.
+31.2 | 6 | A dot on the tab in VS Code means "not saved yet". Press Ctrl + S.
+31.3 | 5 | Save the file, and the browser window next to it changes by itself.
+31.4 | 4 | `ul>li*3` and Tab writes a list with three items.
 31.5 | 2 | `<link rel="stylesheet" href="style.css">` stands above `</head>`.
 32.1 | 1 | `<strong>` stays in the line too. `<p>` starts a new one.
 32.2 | 1 | `height` on an `<a>` does nothing either until you change its display.
@@ -161,7 +161,7 @@
 33.1 | 1 | To put three buttons in a row, style the `<div>` around them.
 33.2 | 2 | `justify-content: center` brings all items together in the middle.
 33.3 | 3 | A small icon beside large text looks right with `align-items: center`.
-33.4 | 1 | Three items with `gap: 10px` have two gaps, and none at the outside.
+33.4 | 1 | With `gap: 10px`, three items in a row have two gaps, and none at the outside. If they wrap, the rows are 10px apart too.
 33.5 | 5 | In a column, `align-items` moves the items left and right instead.
 34.1 | 1 | Four items with `flex: 1` in 400px, without gaps, are 100px each.
 34.2 | 3 | Ten tags on a phone become three or four lines.
@@ -416,7 +416,7 @@
 84.1 | 1 | Project number four is five more lines in `projects.js`.
 84.2 | 4 | A "Like" button that `render()` builds again loses the focus in the same way.
 84.3 | 2 | "Guests could not find the opening hours. I moved them to the top." says more than "HTML, CSS".
-84.4 | 5 | It can contain a list of links to the projects.
+84.4 | 7 | It can contain a list of links to the projects.
 84.5 | 3 | `new Set([1, 1, 1]).size` is 1.
 85.1 | 1 | A letter needs a post office. The form service is yours.
 85.2 | 4 | Before publishing, search all files for `practice.example`. There should be no result.
@@ -447,4 +447,4 @@
 90.2 | 1 | `www` is the name and `leo.github.io` is the value.
 90.3 | 1 | A dishonest shop can have HTTPS too. It only means that nobody reads along on the way.
 90.4 | 3 | On the good page, the path is `style.css`. On the broken one, someone wrote `/css/style.css`.
-90.5 | 5 | A page for a friend's band teaches you more than reading about ten frameworks.
+90.5 | 3 | `shop.html#sale` needs a line that reads `location.hash` when the page opens. Without it, the shop starts with all products.

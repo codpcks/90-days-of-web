@@ -1,5 +1,6 @@
 // Builds the document that runs a learner's code inside a sandboxed iframe.
 import IMAGES from './images.js';
+import DATA from './data.js';
 import { guardJs, guardHtml } from './guard.js';
 
 // This function is turned into text and runs INSIDE the sandbox.
@@ -50,13 +51,7 @@ function harness(cfg) {
   for (const n of ['localStorage', 'sessionStorage']) Object.defineProperty(window, n, { value: api, configurable: true });
 
   // The practice server from day 73 on. It works offline.
-  const DATA = {
-    products: [[1, 'Blue mug', 12, 'kitchen', true], [2, 'Oak board', 24, 'kitchen', true], [3, 'Wool blanket', 48, 'home', false], [4, 'Green mug', 10, 'kitchen', true], [5, 'Desk lamp', 35, 'home', true], [6, 'Notebook', 6, 'office', true]]
-      .map(([id, name, price, category, inStock]) => ({ id, name, price, category, inStock })),
-    users: [[1, 'Mina', 'Busan'], [2, 'Leo', 'Lisbon'], [3, 'Ana', 'Oakville'], [4, 'Ben', 'Leeds'], [5, 'Cleo', 'Athens']].map(([id, name, city]) => ({ id, name, city })),
-    quotes: [{ id: 1, text: 'Practice a little every day.', author: 'Anonymous' }, { id: 2, text: 'Try it and see.', author: 'Anonymous' }],
-    empty: []
-  };
+  const DATA = cfg.data;
   let serverMode = 'ok'; // checks can change it
   // In a check, answers wait until the check has started, also on a slow computer.
   let begin; const started = cfg.check ? new Promise(r => { begin = r; }) : null;
@@ -168,13 +163,13 @@ function harness(cfg) {
 
 const H = harness.toString();
 const safe = s => s.replace(/<\/script/gi, '<\\/script');
-const withImages = s => s.replace(/(?:\.\/)?images\/(cat|mountain|coffee)\.svg/g, (_, n) => IMAGES[n]);
+export const withImages = s => s.replace(/(?:\.\/)?images\/(cat|mountain|coffee)\.svg/g, (_, n) => IMAGES[n]);
 
 export function buildDoc(files, { id, storage = {}, check = false }) {
   let html = guardHtml(files.html ?? '');
   const cssText = files.css ?? '', js = guardJs(files.js ?? '');
   const full = /<!doctype|<html[\s>]/i.test(html);
-  const boot = `<script>(${safe(H)})(${JSON.stringify({ id, storage, files, check }).replace(/</g, '\\u003c')})</script>`;
+  const boot = `<script>(${safe(H)})(${JSON.stringify({ id, storage, files, check, data: DATA }).replace(/</g, '\\u003c')})</script>`;
   const style = `<style>${cssText}</style>`;
   const link = /<link\b(?=[^>]*rel=["']?stylesheet)(?=[^>]*href=["']?(?:\.\/)?style\.css)[^>]*>/i;
   let head = '';

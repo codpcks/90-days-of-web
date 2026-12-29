@@ -1,10 +1,10 @@
 {
   "name": "ninety-days-of-web",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "A 90-day course in HTML, CSS and JavaScript",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node test/content.mjs && node test/ui.mjs",
+    "test": "node test/quiz.mjs && node test/answers.mjs && node test/content.mjs && node test/audit.mjs && node test/ui.mjs && node test/practice.mjs",
     "release": "node scripts/release.mjs"
   },
   "keywords": [],
@@ -26,5 +26,6 @@
     "playwright-core": "^1.66.1",
     "resedit": "^3.1.1"
   },
-  "private": true
+  "private": true,
+  "type": "module"
 }
